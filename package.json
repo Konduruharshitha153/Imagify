@@ -1,0 +1,24 @@
+{
+  "name": "imagify-fullstack",
+  "version": "1.0.0",
+  "description": "Imagify - AI-Powered Text-to-Image Generator",
+  "scripts": {
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start"
+  },
+  "keywords": [
+    "react",
+    "node",
+    "express",
+    "text-to-image",
+    "ai-art",
+    "diffusion",
+    "dalle",
+    "flux"
+  ],
+  "author": "Imagify Team",
+  "license": "MIT"
+}

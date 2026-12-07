@@ -1,0 +1,54 @@
+[
+  {
+    "id": "showcase-1",
+    "prompt": "Cyberpunk geisha with iridescent holographic kimono and neon cherry blossoms in Neo-Tokyo",
+    "finalPrompt": "Cyberpunk geisha with iridescent holographic kimono and neon cherry blossoms in Neo-Tokyo, cyberpunk aesthetic, neon glowing cyan and magenta lights, octane render, 8k ultra-detailed",
+    "style": "cyberpunk",
+    "aspectRatio": "1:1",
+    "dimensions": { "width": 1024, "height": 1024 },
+    "imageUrl": "https://image.pollinations.ai/prompt/Cyberpunk%20geisha%20with%20iridescent%20holographic%20kimono%20and%20neon%20cherry%20blossoms%20in%20Neo-Tokyo%2C%20cyberpunk%20aesthetic%2C%20neon%20glowing%20cyan%20and%20magenta%20lights%2C%20octane%20render%2C%208k%20ultra-detailed?width=1024&height=1024&seed=49281&nologo=true&model=flux",
+    "provider": "pollinations",
+    "model": "flux",
+    "likes": 24,
+    "createdAt": "2026-11-20T14:22:10.000Z"
+  },
+  {
+    "id": "showcase-2",
+    "prompt": "Majestic golden eagle flying above misty fjord mountains at sunrise with photorealistic feathers",
+    "finalPrompt": "Majestic golden eagle flying above misty fjord mountains at sunrise with photorealistic feathers, 8k resolution, shot on 35mm lens, natural volumetric lighting, masterpiece photography",
+    "style": "photorealistic",
+    "aspectRatio": "16:9",
+    "dimensions": { "width": 1280, "height": 720 },
+    "imageUrl": "https://image.pollinations.ai/prompt/Majestic%20golden%20eagle%20flying%20above%20misty%20fjord%20mountains%20at%20sunrise%20with%20photorealistic%20feathers%2C%208k%20resolution%2C%20shot%20on%2035mm%20lens%2C%20natural%20volumetric%20lighting%2C%20masterpiece%20photography?width=1280&height=720&seed=81920&nologo=true&model=flux",
+    "provider": "pollinations",
+    "model": "flux",
+    "likes": 38,
+    "createdAt": "2026-11-21T09:15:32.000Z"
+  },
+  {
+    "id": "showcase-3",
+    "prompt": "Ethereal crystal castle floating on clouds above an emerald ocean during golden hour",
+    "finalPrompt": "Ethereal crystal castle floating on clouds above an emerald ocean during golden hour, high fantasy epic art, mystical ethereal glow, ancient runes, concept art",
+    "style": "fantasy",
+    "aspectRatio": "1:1",
+    "dimensions": { "width": 1024, "height": 1024 },
+    "imageUrl": "https://image.pollinations.ai/prompt/Ethereal%20crystal%20castle%20floating%20on%20clouds%20above%20an%20emerald%20ocean%20during%20golden%20hour%2C%20high%20fantasy%20epic%20art%2C%20mystical%20ethereal%20glow%2C%20concept%20art?width=1024&height=1024&seed=31752&nologo=true&model=flux",
+    "provider": "pollinations",
+    "model": "flux",
+    "likes": 19,
+    "createdAt": "2026-11-21T18:40:00.000Z"
+  },
+  {
+    "id": "showcase-4",
+    "prompt": "Adorable fluffy fox in a cozy winter sweater drinking hot cocoa in a snow globe",
+    "finalPrompt": "Adorable fluffy fox in a cozy winter sweater drinking hot cocoa in a snow globe, Pixar and Disney 3D style, soft raytraced lighting, rendered in Blender 3D",
+    "style": "cinematic_3d",
+    "aspectRatio": "1:1",
+    "dimensions": { "width": 1024, "height": 1024 },
+    "imageUrl": "https://image.pollinations.ai/prompt/Adorable%20fluffy%20fox%20in%20a%20cozy%20winter%20sweater%20drinking%20hot%20cocoa%20in%20a%20snow%20globe%2C%20Pixar%20and%20Disney%203D%20style%2C%20soft%20raytraced%20lighting%2C%20rendered%20in%20Blender%203D?width=1024&height=1024&seed=90231&nologo=true&model=flux",
+    "provider": "pollinations",
+    "model": "flux",
+    "likes": 42,
+    "createdAt": "2026-11-22T08:12:15.000Z"
+  }
+]
